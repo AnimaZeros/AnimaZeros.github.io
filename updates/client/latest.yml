@@ -1,8 +1,8 @@
-version: 2.3.1
+version: 2.6.0
 files:
-  - url: AnimaLauncher-Client-Setup-2.3.1.exe
-    sha512: w3caYy3h0pTOakJSFu+yfx0OoAo1lIn3vEDzB3xWF03e4h+XsI83P9r6KrDiKcDoLb93pxcyz0NeOXVi86MycA==
-    size: 82767374
-path: AnimaLauncher-Client-Setup-2.3.1.exe
-sha512: w3caYy3h0pTOakJSFu+yfx0OoAo1lIn3vEDzB3xWF03e4h+XsI83P9r6KrDiKcDoLb93pxcyz0NeOXVi86MycA==
-releaseDate: '2026-12-19T13:28:49.723Z'
+  - url: AnimaLauncher-Client-Setup-2.6.0.exe
+    sha512: PyR5D+d+fRpohPaaS/K+0uAuOwJM+PW2TmUADY7Ww+OYf0yKR22t17dBfTKiqXK1B7F4RNE9w2Vyut/OH97jKA==
+    size: 82778745
+path: AnimaLauncher-Client-Setup-2.6.0.exe
+sha512: PyR5D+d+fRpohPaaS/K+0uAuOwJM+PW2TmUADY7Ww+OYf0yKR22t17dBfTKiqXK1B7F4RNE9w2Vyut/OH97jKA==
+releaseDate: '2026-12-19T15:09:22.919Z'
