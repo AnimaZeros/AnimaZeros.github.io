@@ -1,8 +1,8 @@
-version: 3.3.1
+version: 3.3.5
 files:
-  - url: AnimaLauncher-Client-Setup-3.3.1.exe
-    sha512: fR7h+d0OYRl3bljjfoSEjmaPeHOIcpWJycplnnUSng2kzTgbN/ge+MYfBzuDDlxzE5frmbaDnUvZVLztQ8X8Kg==
-    size: 82790176
-path: AnimaLauncher-Client-Setup-3.3.1.exe
-sha512: fR7h+d0OYRl3bljjfoSEjmaPeHOIcpWJycplnnUSng2kzTgbN/ge+MYfBzuDDlxzE5frmbaDnUvZVLztQ8X8Kg==
-releaseDate: '2026-12-23T06:56:14.938Z'
+  - url: AnimaLauncher-Client-Setup-3.3.5.exe
+    sha512: oWfi+CvzH/co+hEst2cyQzjPh9ffa7FEejBZQV4UQXtN4RQezHQGrA92oVlToUltADTuv+NXaM8/oO8eyszu8A==
+    size: 82790949
+path: AnimaLauncher-Client-Setup-3.3.5.exe
+sha512: oWfi+CvzH/co+hEst2cyQzjPh9ffa7FEejBZQV4UQXtN4RQezHQGrA92oVlToUltADTuv+NXaM8/oO8eyszu8A==
+releaseDate: '2026-12-23T07:58:12.246Z'
