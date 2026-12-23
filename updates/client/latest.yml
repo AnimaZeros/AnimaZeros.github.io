@@ -1,8 +1,8 @@
-version: 2.8.1
+version: 3.3.1
 files:
-  - url: AnimaLauncher-Client-Setup-2.8.1.exe
-    sha512: NWTbDwgPJSIrNFMqYBEWx94xsax75IYIMpPUBZG21rZMxot/4nJQRfF74mm3OVqpUxG8clttNcQZBU6fw7nDLw==
-    size: 82783060
-path: AnimaLauncher-Client-Setup-2.8.1.exe
-sha512: NWTbDwgPJSIrNFMqYBEWx94xsax75IYIMpPUBZG21rZMxot/4nJQRfF74mm3OVqpUxG8clttNcQZBU6fw7nDLw==
-releaseDate: '2026-12-22T06:57:34.398Z'
+  - url: AnimaLauncher-Client-Setup-3.3.1.exe
+    sha512: fR7h+d0OYRl3bljjfoSEjmaPeHOIcpWJycplnnUSng2kzTgbN/ge+MYfBzuDDlxzE5frmbaDnUvZVLztQ8X8Kg==
+    size: 82790176
+path: AnimaLauncher-Client-Setup-3.3.1.exe
+sha512: fR7h+d0OYRl3bljjfoSEjmaPeHOIcpWJycplnnUSng2kzTgbN/ge+MYfBzuDDlxzE5frmbaDnUvZVLztQ8X8Kg==
+releaseDate: '2026-12-23T06:56:14.938Z'
