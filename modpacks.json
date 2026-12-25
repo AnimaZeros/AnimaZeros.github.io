@@ -24334,6 +24334,122 @@
       "id": "site-a235c1a0",
       "versions": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-25",
+          "changelog": "",
+          "files": [
+            {
+              "path": "mods/!mixinbooter-8.9.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/!mixinbooter-8.9.jar",
+              "sha1": "dfa664921d299a4e06a3cd65222a30fce2675e49",
+              "size": 1791538
+            },
+            {
+              "path": "mods/blockbuster-2.6.1-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/blockbuster-2.6.1-1.12.2.jar",
+              "sha1": "e5c8bc811299d8b39e13088a27361c690397b38a",
+              "size": 1892096
+            },
+            {
+              "path": "mods/chameleon-1.2.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/chameleon-1.2.2.jar",
+              "sha1": "29ae5a153ed1ebb97cf96fa3ac953a11618ff25b",
+              "size": 119345
+            },
+            {
+              "path": "mods/CreativeCore_v1.10.71_mc1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/CreativeCore_v1.10.71_mc1.12.2.jar",
+              "sha1": "2c60a20ae9c9431a3b215a331c2b2af7fa3a060c",
+              "size": 1321137
+            },
+            {
+              "path": "mods/geckolib-forge-1.12.2-3.0.31.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/geckolib-forge-1.12.2-3.0.31.jar",
+              "sha1": "abab17e7e19cba9ab575425a32419eb9db9cb876",
+              "size": 3702893
+            },
+            {
+              "path": "mods/hntinfected-1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/hntinfected-1.0.jar",
+              "sha1": "761260c9e158d55f1d231e2fe076a092ed5deec7",
+              "size": 603811
+            },
+            {
+              "path": "mods/hunt.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/hunt.jar",
+              "sha1": "bb3731c9d35595ccef6072087aed3b15b03cef96",
+              "size": 1677224
+            },
+            {
+              "path": "mods/huntclient-1.0-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/huntclient-1.0-1.12.2.jar",
+              "sha1": "1fbb1b2d6cc5ecab8c888049418159967b0de2c7",
+              "size": 33723
+            },
+            {
+              "path": "mods/LittleTiles_v1.5.87_mc1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/LittleTiles_v1.5.87_mc1.12.2.jar",
+              "sha1": "f77d34ddd13caeb4781908443f73e51b9118fe60",
+              "size": 1994663
+            },
+            {
+              "path": "mods/mappet-0.9-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/mappet-0.9-1.12.2.jar",
+              "sha1": "d681e63c5f49cfe6213abfb0c27632f46f179a1d",
+              "size": 2481950
+            },
+            {
+              "path": "mods/mappetExtras-1.4.3-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/mappetExtras-1.4.3-1.12.2.jar",
+              "sha1": "473d68229caa4902486bc2888a2526b44b530504",
+              "size": 472998
+            },
+            {
+              "path": "mods/mclib-2.4.2-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/mclib-2.4.2-1.12.2.jar",
+              "sha1": "893351d4fe2eacd8304a89e6c78e8bc852b28fd8",
+              "size": 748794
+            },
+            {
+              "path": "mods/Metamorph-1.3.1-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/Metamorph-1.3.1-1.12.2.jar",
+              "sha1": "1832b29483ba6fadbe7e2deede3b8fa15db6aeab",
+              "size": 398770
+            },
+            {
+              "path": "mods/nashorn.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/nashorn.jar",
+              "sha1": "0aff5955307de62ff860116d672523748cd43627",
+              "size": 2024157
+            },
+            {
+              "path": "mods/preview_OptiFine_1.12.2_HD_U_G6_pre1.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/preview_OptiFine_1.12.2_HD_U_G6_pre1.jar",
+              "sha1": "ab2118b1ed23444d6decf081e0295e4c679af6c2",
+              "size": 2668221
+            },
+            {
+              "path": "mods/voicechat-forge-1.12.2-2.4.13.jar",
+              "sha1": "2715ee059f054f223ed0f9c4631fd20a02b21b9e",
+              "size": 8502655,
+              "parts": [
+                "https://animazeros.github.io/packs/site-a235c1a0/parts/2715ee059f054f223ed0f9c4631fd20a02b21b9e/0",
+                "https://animazeros.github.io/packs/site-a235c1a0/parts/2715ee059f054f223ed0f9c4631fd20a02b21b9e/1",
+                "https://animazeros.github.io/packs/site-a235c1a0/parts/2715ee059f054f223ed0f9c4631fd20a02b21b9e/2"
+              ]
+            }
+          ],
+          "overrides": {
+            "sha1": "bf0acaae73ff0f7e533c52f719bf4bb055863727",
+            "size": 8619230,
+            "parts": [
+              "https://animazeros.github.io/packs/site-a235c1a0/parts/bf0acaae73ff0f7e533c52f719bf4bb055863727/0",
+              "https://animazeros.github.io/packs/site-a235c1a0/parts/bf0acaae73ff0f7e533c52f719bf4bb055863727/1",
+              "https://animazeros.github.io/packs/site-a235c1a0/parts/bf0acaae73ff0f7e533c52f719bf4bb055863727/2"
+            ]
+          }
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-22",
           "changelog": "1.1",
