@@ -24334,6 +24334,122 @@
       "id": "site-a235c1a0",
       "versions": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-25",
+          "changelog": "",
+          "files": [
+            {
+              "path": "mods/!mixinbooter-8.9.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/!mixinbooter-8.9.jar",
+              "sha1": "dfa664921d299a4e06a3cd65222a30fce2675e49",
+              "size": 1791538
+            },
+            {
+              "path": "mods/blockbuster-2.6.1-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/blockbuster-2.6.1-1.12.2.jar",
+              "sha1": "e5c8bc811299d8b39e13088a27361c690397b38a",
+              "size": 1892096
+            },
+            {
+              "path": "mods/chameleon-1.2.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/chameleon-1.2.2.jar",
+              "sha1": "29ae5a153ed1ebb97cf96fa3ac953a11618ff25b",
+              "size": 119345
+            },
+            {
+              "path": "mods/CreativeCore_v1.10.71_mc1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/CreativeCore_v1.10.71_mc1.12.2.jar",
+              "sha1": "2c60a20ae9c9431a3b215a331c2b2af7fa3a060c",
+              "size": 1321137
+            },
+            {
+              "path": "mods/geckolib-forge-1.12.2-3.0.31.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/geckolib-forge-1.12.2-3.0.31.jar",
+              "sha1": "abab17e7e19cba9ab575425a32419eb9db9cb876",
+              "size": 3702893
+            },
+            {
+              "path": "mods/hntinfected-1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/hntinfected-1.0.jar",
+              "sha1": "761260c9e158d55f1d231e2fe076a092ed5deec7",
+              "size": 603811
+            },
+            {
+              "path": "mods/hunt.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/hunt.jar",
+              "sha1": "bb3731c9d35595ccef6072087aed3b15b03cef96",
+              "size": 1677224
+            },
+            {
+              "path": "mods/huntclient-1.0-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/huntclient-1.0-1.12.2.jar",
+              "sha1": "1fbb1b2d6cc5ecab8c888049418159967b0de2c7",
+              "size": 33723
+            },
+            {
+              "path": "mods/LittleTiles_v1.5.87_mc1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/LittleTiles_v1.5.87_mc1.12.2.jar",
+              "sha1": "f77d34ddd13caeb4781908443f73e51b9118fe60",
+              "size": 1994663
+            },
+            {
+              "path": "mods/mappet-0.9-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/mappet-0.9-1.12.2.jar",
+              "sha1": "d681e63c5f49cfe6213abfb0c27632f46f179a1d",
+              "size": 2481950
+            },
+            {
+              "path": "mods/mappetExtras-1.4.3-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/mappetExtras-1.4.3-1.12.2.jar",
+              "sha1": "473d68229caa4902486bc2888a2526b44b530504",
+              "size": 472998
+            },
+            {
+              "path": "mods/mclib-2.4.2-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/mclib-2.4.2-1.12.2.jar",
+              "sha1": "893351d4fe2eacd8304a89e6c78e8bc852b28fd8",
+              "size": 748794
+            },
+            {
+              "path": "mods/Metamorph-1.3.1-1.12.2.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/Metamorph-1.3.1-1.12.2.jar",
+              "sha1": "1832b29483ba6fadbe7e2deede3b8fa15db6aeab",
+              "size": 398770
+            },
+            {
+              "path": "mods/nashorn.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/nashorn.jar",
+              "sha1": "0aff5955307de62ff860116d672523748cd43627",
+              "size": 2024157
+            },
+            {
+              "path": "mods/preview_OptiFine_1.12.2_HD_U_G6_pre1.jar",
+              "url": "https://animazeros.github.io/packs/site-a235c1a0/files/mods/preview_OptiFine_1.12.2_HD_U_G6_pre1.jar",
+              "sha1": "ab2118b1ed23444d6decf081e0295e4c679af6c2",
+              "size": 2668221
+            },
+            {
+              "path": "mods/voicechat-forge-1.12.2-2.4.13.jar",
+              "sha1": "2715ee059f054f223ed0f9c4631fd20a02b21b9e",
+              "size": 8502655,
+              "parts": [
+                "https://animazeros.github.io/packs/site-a235c1a0/parts/2715ee059f054f223ed0f9c4631fd20a02b21b9e/0",
+                "https://animazeros.github.io/packs/site-a235c1a0/parts/2715ee059f054f223ed0f9c4631fd20a02b21b9e/1",
+                "https://animazeros.github.io/packs/site-a235c1a0/parts/2715ee059f054f223ed0f9c4631fd20a02b21b9e/2"
+              ]
+            }
+          ],
+          "overrides": {
+            "sha1": "bf0acaae73ff0f7e533c52f719bf4bb055863727",
+            "size": 8619230,
+            "parts": [
+              "https://animazeros.github.io/packs/site-a235c1a0/parts/bf0acaae73ff0f7e533c52f719bf4bb055863727/0",
+              "https://animazeros.github.io/packs/site-a235c1a0/parts/bf0acaae73ff0f7e533c52f719bf4bb055863727/1",
+              "https://animazeros.github.io/packs/site-a235c1a0/parts/bf0acaae73ff0f7e533c52f719bf4bb055863727/2"
+            ]
+          }
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-22",
           "changelog": "1.1",
@@ -24611,6 +24727,1297 @@
     {
       "id": "site-b8cc8eaa",
       "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-25",
+          "changelog": "2.0",
+          "files": [
+            {
+              "path": "mods/AdvancedAE-1.3.6-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/AdvancedAE-1.3.6-1.20.1.jar",
+              "sha1": "d8d9612c37a6cece6cd885f33e52c1489467a13f",
+              "size": 2486306
+            },
+            {
+              "path": "mods/AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+              "sha1": "6e7b01db61f9646977bd06e9d85492a667d4a8bd",
+              "size": 208850
+            },
+            {
+              "path": "mods/ae2cpubox-1.20.1-1.1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ae2cpubox-1.20.1-1.1.0.jar",
+              "sha1": "7b30994095c2205f4c8db2be2f4ebe56f24629e3",
+              "size": 39339
+            },
+            {
+              "path": "mods/ae2ct-1.20.1-1.1.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ae2ct-1.20.1-1.1.1.jar",
+              "sha1": "e6c9d9c2cd9c52aec6364d87e78924f6165b7998",
+              "size": 242196
+            },
+            {
+              "path": "mods/AE2NetworkAnalyzer-1.20-1.0.6-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/AE2NetworkAnalyzer-1.20-1.0.6-forge.jar",
+              "sha1": "7616ab6cf999f1844edc87433f60dfe45d829ce8",
+              "size": 827642
+            },
+            {
+              "path": "mods/ae2wtlib-15.3.3-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ae2wtlib-15.3.3-forge.jar",
+              "sha1": "1a546af04844677542b6914191783c7de15364fc",
+              "size": 229518
+            },
+            {
+              "path": "mods/AEInfinityBooster-1.20.1-1.0.0+51.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/AEInfinityBooster-1.20.1-1.0.0%2B51.jar",
+              "sha1": "75a5e5d6b656034f0e33f627899c58de5b7c6e12",
+              "size": 25924
+            },
+            {
+              "path": "mods/aiotbotania-1.20.1-4.0.8.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/aiotbotania-1.20.1-4.0.8.jar",
+              "sha1": "340a788b60b2cf3d69a353602b0ec8631ad0659a",
+              "size": 211181
+            },
+            {
+              "path": "mods/AmbientSounds_FORGE_v6.3.10_mc1.20.1.jar",
+              "sha1": "feb797f5303eb0b43002ad8ea366530249b4710b",
+              "size": 53432458,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/2",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/3",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/4",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/5",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/6",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/7",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/8",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/9",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/10",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/11",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/feb797f5303eb0b43002ad8ea366530249b4710b/12"
+              ]
+            },
+            {
+              "path": "mods/amendments-1.20-2.2.6.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/amendments-1.20-2.2.6.jar",
+              "sha1": "dc79f8c5326b059c8f136765b4bca826147cf2d7",
+              "size": 1315525
+            },
+            {
+              "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+              "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
+              "size": 47428
+            },
+            {
+              "path": "mods/applied-botanics-forge-1.5.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/applied-botanics-forge-1.5.2.jar",
+              "sha1": "cf8882da1f4d8f6af0b201245d1a6d609b2f2881",
+              "size": 255666
+            },
+            {
+              "path": "mods/appliedenergistics2-forge-15.4.12.jar",
+              "sha1": "4e81984691e35c729880a11f72deb52dcc74d41f",
+              "size": 8501298,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/4e81984691e35c729880a11f72deb52dcc74d41f/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/4e81984691e35c729880a11f72deb52dcc74d41f/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/4e81984691e35c729880a11f72deb52dcc74d41f/2"
+              ]
+            },
+            {
+              "path": "mods/architectury-9.2.14-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/architectury-9.2.14-forge.jar",
+              "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+              "size": 580602
+            },
+            {
+              "path": "mods/artifacts-forge-9.5.19.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/artifacts-forge-9.5.19.jar",
+              "sha1": "91ab6fc2cc208550f7fc37c43e42eba81eff318e",
+              "size": 850974
+            },
+            {
+              "path": "mods/Asgardandelions-For-Botania-v0.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Asgardandelions-For-Botania-v0.2.jar",
+              "sha1": "399aad4abb1328741e3f52e118c532c8af15af5d",
+              "size": 57818
+            },
+            {
+              "path": "mods/Avaritia-Tweak-1.20.1-1.0.2-release.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Avaritia-Tweak-1.20.1-1.0.2-release.jar",
+              "sha1": "47d76e8517dd405fd18ce7da6faede36e2482383",
+              "size": 567255
+            },
+            {
+              "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/balm-forge-1.20.1-7.3.44.jar",
+              "sha1": "b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443",
+              "size": 561741
+            },
+            {
+              "path": "mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+              "sha1": "a62ed641fe95d9fea041dea8689f5a037aece597",
+              "size": 100436
+            },
+            {
+              "path": "mods/BetterF3-7.0.2-Forge-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/BetterF3-7.0.2-Forge-1.20.1.jar",
+              "sha1": "b65cba59e87dc6c6d1aa9c47f09b9996b4e5075d",
+              "size": 468517
+            },
+            {
+              "path": "mods/betterfpsdist-1.20.1-6.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/betterfpsdist-1.20.1-6.0.jar",
+              "sha1": "8e4fe2cd85c08c24ab363b47a63d1c872fc3cc1e",
+              "size": 19917
+            },
+            {
+              "path": "mods/BetterThirdPerson-Forge-1.20-1.9.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/BetterThirdPerson-Forge-1.20-1.9.0.jar",
+              "sha1": "0b0a3ff3b244fa191b3f9580547071dee46f7276",
+              "size": 61525
+            },
+            {
+              "path": "mods/biomeremover-forge-1.20.1-1.1.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/biomeremover-forge-1.20.1-1.1.1.jar",
+              "sha1": "1760f5965afb67aa4f454b2e4fc21dd4c8195255",
+              "size": 100538
+            },
+            {
+              "path": "mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+              "sha1": "9df4908f606c6dc62a358b3e04e3fdedba59a12c",
+              "size": 343925
+            },
+            {
+              "path": "mods/Botania-1.20.1-456-FORGE.jar",
+              "sha1": "17e0cab4160e86f434cd137a60faeb2594ae4e15",
+              "size": 12226445,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/17e0cab4160e86f434cd137a60faeb2594ae4e15/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/17e0cab4160e86f434cd137a60faeb2594ae4e15/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/17e0cab4160e86f434cd137a60faeb2594ae4e15/2"
+              ]
+            },
+            {
+              "path": "mods/botania-mana-greenhouse-1.8.2-forge-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/botania-mana-greenhouse-1.8.2-forge-1.20.1.jar",
+              "sha1": "100131d439bc307e03f75b1db12a10cc3a76dd36",
+              "size": 381134
+            },
+            {
+              "path": "mods/botanicalextramachinery-1.3.0.5.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/botanicalextramachinery-1.3.0.5.jar",
+              "sha1": "6352d79db751a2b8a6bae658977cde40102cfcaf",
+              "size": 1825661
+            },
+            {
+              "path": "mods/BotanicalMachinery-1.20.1-3.0.10.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/BotanicalMachinery-1.20.1-3.0.10.jar",
+              "sha1": "c37675b395edd3643da78ae9db8424da24812c65",
+              "size": 250613
+            },
+            {
+              "path": "mods/BotanyPots-Forge-1.20.1-13.0.43.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/BotanyPots-Forge-1.20.1-13.0.43.jar",
+              "sha1": "36d5c12071293df90a3599df6076b974e94b26d3",
+              "size": 1050211
+            },
+            {
+              "path": "mods/BotanyPotsTiers-Forge-1.20.1-6.0.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/BotanyPotsTiers-Forge-1.20.1-6.0.2.jar",
+              "sha1": "3ee7a8d8af480f807a8849693c4b46ec21a5d454",
+              "size": 868071
+            },
+            {
+              "path": "mods/BrandonsCore-1.20.1-3.2.1.302-universal.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/BrandonsCore-1.20.1-3.2.1.302-universal.jar",
+              "sha1": "1378ba5f84267c18f945c52d787ac86e40d6c241",
+              "size": 1358270
+            },
+            {
+              "path": "mods/buildinggadgets2-1.0.8.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/buildinggadgets2-1.0.8.jar",
+              "sha1": "d06a806e8ca84a9e96a69c32da4b43226a51e0c9",
+              "size": 3833683
+            },
+            {
+              "path": "mods/canary-mc1.20.1-0.3.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/canary-mc1.20.1-0.3.3.jar",
+              "sha1": "898abd9e337ef1c677ce93f5589497a09c7e9850",
+              "size": 594191
+            },
+            {
+              "path": "mods/chat_heads-0.15.7-forge-1.20.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/chat_heads-0.15.7-forge-1.20.jar",
+              "sha1": "80582e413216eb014d83252b05c731a4a151fe9b",
+              "size": 724902
+            },
+            {
+              "path": "mods/Chunky-1.3.146.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Chunky-1.3.146.jar",
+              "sha1": "0b782d12b4ac3b03a94c28f32e9b2d5587d1dd50",
+              "size": 341451
+            },
+            {
+              "path": "mods/cloth-config-11.1.136-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/cloth-config-11.1.136-forge.jar",
+              "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+              "size": 1181413
+            },
+            {
+              "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+              "sha1": "97cc669f68dbe812cb77cc3631339334fc28b877",
+              "size": 20299
+            },
+            {
+              "path": "mods/CodeChickenLib-1.20.1-4.4.0.528-universal.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/CodeChickenLib-1.20.1-4.4.0.528-universal.jar",
+              "sha1": "66c614b047414e3cfcd69ff7f001b7033c5813c6",
+              "size": 1473536
+            },
+            {
+              "path": "mods/Coins-Forge-1.20.1-13.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Coins-Forge-1.20.1-13.0.4.jar",
+              "sha1": "8f4bf2a1816114ce3ab4074d40a3915b63d306d4",
+              "size": 45105
+            },
+            {
+              "path": "mods/collective-1.20.1-8.47.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/collective-1.20.1-8.47.jar",
+              "sha1": "60507e934a4e814ea081f43b295b93c8216511e7",
+              "size": 746474
+            },
+            {
+              "path": "mods/configured-forge-1.20.1-2.2.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/configured-forge-1.20.1-2.2.3.jar",
+              "sha1": "065c2d287a52f52fc8d33d780192325ee6f4b6ae",
+              "size": 418929
+            },
+            {
+              "path": "mods/constructionwand-1.20.1-2.11.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/constructionwand-1.20.1-2.11.jar",
+              "sha1": "80bd5223cd8984dc1038cb9f2d1cb6b97f31998a",
+              "size": 210312
+            },
+            {
+              "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Controlling-forge-1.20.1-12.0.2.jar",
+              "sha1": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd",
+              "size": 115280
+            },
+            {
+              "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/coroutil-forge-1.20.1-1.3.7.jar",
+              "sha1": "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0",
+              "size": 64187
+            },
+            {
+              "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/corpse-forge-1.20.1-1.0.23.jar",
+              "sha1": "843b16ca88bc5c390bb22a2a84437e6bffdd43dd",
+              "size": 245644
+            },
+            {
+              "path": "mods/cosmeticarmorreworked-1.20.1-v1a.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/cosmeticarmorreworked-1.20.1-v1a.jar",
+              "sha1": "afd9fa3fe95e8c086e8d439df403ed1e5ea5cbea",
+              "size": 88752
+            },
+            {
+              "path": "mods/countermod-2.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/countermod-2.0.4.jar",
+              "sha1": "465ee6caf770c5b43016d53048b7d643cc24f837",
+              "size": 1546281
+            },
+            {
+              "path": "mods/craftstudio-1.8.1-forge-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/craftstudio-1.8.1-forge-1.20.1.jar",
+              "sha1": "2fff43229946db1e674bb7ab7c2ab12b98eb85d9",
+              "size": 185748
+            },
+            {
+              "path": "mods/CraftTweaker-forge-1.20.1-14.0.60.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/CraftTweaker-forge-1.20.1-14.0.60.jar",
+              "sha1": "79ddddd3f14f8d4992ba90a7a8980918ed1b9ff8",
+              "size": 3271742
+            },
+            {
+              "path": "mods/CreativeCore_FORGE_v2.12.40_mc1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/CreativeCore_FORGE_v2.12.40_mc1.20.1.jar",
+              "sha1": "f8b65310e0183630dd00c1ade12f9b6ecd243287",
+              "size": 1144290
+            },
+            {
+              "path": "mods/Cucumber-1.20.1-7.0.16.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Cucumber-1.20.1-7.0.16.jar",
+              "sha1": "88a9ec30e4acb5c80a3ae060ad70b79e945293c6",
+              "size": 271462
+            },
+            {
+              "path": "mods/cupboard-1.20.1-4.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/cupboard-1.20.1-4.2.jar",
+              "sha1": "db25dfc4935b7f1bde62c69f13a7b70e2ecd9f2f",
+              "size": 33422
+            },
+            {
+              "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/curios-forge-5.14.1%2B1.20.1.jar",
+              "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+              "size": 398066
+            },
+            {
+              "path": "mods/Cyclic-1.20.1-1.13.7.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Cyclic-1.20.1-1.13.7.jar",
+              "sha1": "f5e2a09fea3345f0bd891b613452d6ccb64b9865",
+              "size": 4275426
+            },
+            {
+              "path": "mods/diamondvein-1.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/diamondvein-1.2.jar",
+              "sha1": "6777e7134f66b257b6ab94ce3774e811d67896a7",
+              "size": 66347
+            },
+            {
+              "path": "mods/Draconic-Evolution-1.20.1-3.1.2.621-universal.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Draconic-Evolution-1.20.1-3.1.2.621-universal.jar",
+              "sha1": "8abd0ee849f9654ec91d3ecbd115e2c296f08c73",
+              "size": 5934411
+            },
+            {
+              "path": "mods/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+              "sha1": "a33d48809db8a2f1eb3667fe140d7a4104d80dca",
+              "size": 281881
+            },
+            {
+              "path": "mods/durabilitytooltip-1.2.0-forge-mc1.20.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/durabilitytooltip-1.2.0-forge-mc1.20.jar",
+              "sha1": "e909cb910899e0ea38ec987e536345dc5c0822f9",
+              "size": 23062
+            },
+            {
+              "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/embeddium-0.3.31%2Bmc1.20.1.jar",
+              "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+              "size": 1320675
+            },
+            {
+              "path": "mods/emi-1.1.24+1.20.1+forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/emi-1.1.24%2B1.20.1%2Bforge.jar",
+              "sha1": "ea320200878e4a49196760234a22da763671520a",
+              "size": 1121750
+            },
+            {
+              "path": "mods/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+              "sha1": "0328a8350cf0a6d1c44265367a077649088b354b",
+              "size": 66883
+            },
+            {
+              "path": "mods/endermanoverhaul-forge-1.20.1-1.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/endermanoverhaul-forge-1.20.1-1.0.4.jar",
+              "sha1": "636a2b20a5973fcb80016370865cb4251e029b6a",
+              "size": 1208062
+            },
+            {
+              "path": "mods/EnderStorage-1.20.1-2.11.0.188-universal.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/EnderStorage-1.20.1-2.11.0.188-universal.jar",
+              "sha1": "19a4935881634bdb98aad4aba6e548b13ffaded7",
+              "size": 246017
+            },
+            {
+              "path": "mods/entityculling-forge-1.11.3-mc1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/entityculling-forge-1.11.3-mc1.20.1.jar",
+              "sha1": "d3c513e88ef9f5cdd7e27d17d923d4dca69c6d55",
+              "size": 1515076
+            },
+            {
+              "path": "mods/EpheroLib-1.20.1-FORGE-1.2.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/EpheroLib-1.20.1-FORGE-1.2.0.jar",
+              "sha1": "1eca21b906d38321bf60919dd3b12d160e5e6935",
+              "size": 756864
+            },
+            {
+              "path": "mods/eventwrapper-forge-1.20.1-1.1.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/eventwrapper-forge-1.20.1-1.1.4.jar",
+              "sha1": "93d6f86a4a2d45b673a13ffb8cf4bc646a9669eb",
+              "size": 1564001
+            },
+            {
+              "path": "mods/exdeorum-1.46.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/exdeorum-1.46.jar",
+              "sha1": "6ea378ef5f1bdbcdf87ad75576de1c94993461ee",
+              "size": 2042273
+            },
+            {
+              "path": "mods/ExplorersCompass-1.20.1-1.4.0-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ExplorersCompass-1.20.1-1.4.0-forge.jar",
+              "sha1": "23b7544ab3ebd1ab9c88255434ff9dc7f217766b",
+              "size": 174387
+            },
+            {
+              "path": "mods/ExtendedAE-1.20-1.4.22-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ExtendedAE-1.20-1.4.22-forge.jar",
+              "sha1": "3b008bf1731497bb7f3c5c7160264ae7cf5d6f54",
+              "size": 2973223
+            },
+            {
+              "path": "mods/extrabotany-forge-1.20.1-1.9.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/extrabotany-forge-1.20.1-1.9.2.jar",
+              "sha1": "45fab25901a4c1d86bd45457d572072c96a83dec",
+              "size": 3869675
+            },
+            {
+              "path": "mods/extrasounds-1.5.6+1.20.1-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/extrasounds-1.5.6%2B1.20.1-forge.jar",
+              "sha1": "f257b19ec910c1105a9c6a0d6d96e3c3fba74ebc",
+              "size": 564826
+            },
+            {
+              "path": "mods/extremeassembler-1.0.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/extremeassembler-1.0.0.jar",
+              "sha1": "76a65c31c56c32788f0d5ff2d69374ccf36713ff",
+              "size": 161141
+            },
+            {
+              "path": "mods/fancymenu_forge_3.9.14_MC_1.20.1.jar",
+              "sha1": "8916c8f2f12a986365148661fb59650950913b32",
+              "size": 26191988,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/8916c8f2f12a986365148661fb59650950913b32/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/8916c8f2f12a986365148661fb59650950913b32/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/8916c8f2f12a986365148661fb59650950913b32/2",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/8916c8f2f12a986365148661fb59650950913b32/3",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/8916c8f2f12a986365148661fb59650950913b32/4",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/8916c8f2f12a986365148661fb59650950913b32/5",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/8916c8f2f12a986365148661fb59650950913b32/6"
+              ]
+            },
+            {
+              "path": "mods/farsight-1.20.1-5.5.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/farsight-1.20.1-5.5.1.jar",
+              "sha1": "471274974706617095b5161ed503210f3088af6d",
+              "size": 32752
+            },
+            {
+              "path": "mods/FastFurnace-1.20.1-8.0.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/FastFurnace-1.20.1-8.0.2.jar",
+              "sha1": "b144b8599acd3fac3f8f9d31fa217a4a5b942f61",
+              "size": 6170
+            },
+            {
+              "path": "mods/fastprimiteage-1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/fastprimiteage-1.0.jar",
+              "sha1": "e1d9d0df9066baf112b1414cc4cc5c7e54c29243",
+              "size": 3320
+            },
+            {
+              "path": "mods/faststeamage-1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/faststeamage-1.0.jar",
+              "sha1": "504475f499c360d3d0c1d0e57e80ff67c05812ee",
+              "size": 2830
+            },
+            {
+              "path": "mods/FastWorkbench-1.20.1-8.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/FastWorkbench-1.20.1-8.0.4.jar",
+              "sha1": "1a322a85e7c7024b8a0715c12d27b5ed0930d729",
+              "size": 28188
+            },
+            {
+              "path": "mods/ferritecore-6.0.1-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ferritecore-6.0.1-forge.jar",
+              "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+              "size": 123034
+            },
+            {
+              "path": "mods/findme-3.2.2-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/findme-3.2.2-forge.jar",
+              "sha1": "c0a43be612e4aaac7f31914608d2bf4a88fb1621",
+              "size": 38335
+            },
+            {
+              "path": "mods/flib-1.20.1-0.0.16.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/flib-1.20.1-0.0.16.jar",
+              "sha1": "3f1b66947cf152c88b4f104ac2ad45865d583b97",
+              "size": 276850
+            },
+            {
+              "path": "mods/forgivingvoid-forge-1.20.1-10.0.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/forgivingvoid-forge-1.20.1-10.0.3.jar",
+              "sha1": "f5a37657eabf996da59b1caa07e8c9611ea90eeb",
+              "size": 69739
+            },
+            {
+              "path": "mods/FpsReducer2-forge-1.20.1-2.5.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/FpsReducer2-forge-1.20.1-2.5.1.jar",
+              "sha1": "4920a2e1d17090007179a568181624847fba0993",
+              "size": 125660
+            },
+            {
+              "path": "mods/fragmentum-5.3.0+1.20.1-forge.jar",
+              "sha1": "a793c810c4eb15bef41ef5b467365f66c6b015d9",
+              "size": 8597690,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/a793c810c4eb15bef41ef5b467365f66c6b015d9/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/a793c810c4eb15bef41ef5b467365f66c6b015d9/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/a793c810c4eb15bef41ef5b467365f66c6b015d9/2"
+              ]
+            },
+            {
+              "path": "mods/freecam-forge-1.2.1+1.20.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/freecam-forge-1.2.1%2B1.20.jar",
+              "sha1": "e4224b56750a1fe3956ae73a65f4470be3e0df3b",
+              "size": 75389
+            },
+            {
+              "path": "mods/ftb-chunks-forge-2001.3.8.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftb-chunks-forge-2001.3.8.jar",
+              "sha1": "ee2d0cdac6d2ca31f43da30f76dff8c6bae9d687",
+              "size": 1159043
+            },
+            {
+              "path": "mods/ftb-essentials-forge-2001.2.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftb-essentials-forge-2001.2.4.jar",
+              "sha1": "4f898578e3cc321397dbc59a0c44e2927000bd32",
+              "size": 157732
+            },
+            {
+              "path": "mods/ftb-library-forge-2001.2.13.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftb-library-forge-2001.2.13.jar",
+              "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e",
+              "size": 780558
+            },
+            {
+              "path": "mods/ftb-quests-forge-2001.4.22.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftb-quests-forge-2001.4.22.jar",
+              "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa",
+              "size": 1255469
+            },
+            {
+              "path": "mods/ftb-teams-forge-2001.3.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftb-teams-forge-2001.3.2.jar",
+              "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e",
+              "size": 252579
+            },
+            {
+              "path": "mods/ftb-ultimine-forge-2001.1.8.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftb-ultimine-forge-2001.1.8.jar",
+              "sha1": "c2a1eb72c36ad067faafbff4e1618c4db906de74",
+              "size": 129653
+            },
+            {
+              "path": "mods/ftb-xmod-compat-forge-2.1.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftb-xmod-compat-forge-2.1.3.jar",
+              "sha1": "0584f628d2bc6a612d79dee368324357ebae1423",
+              "size": 129725
+            },
+            {
+              "path": "mods/ftbbackups2-forge-1.20-1.0.23.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ftbbackups2-forge-1.20-1.0.23.jar",
+              "sha1": "4b100de40338247a3fbf4d1fd1846257c5338189",
+              "size": 1954591
+            },
+            {
+              "path": "mods/functionalstorage-1.20.1-1.2.10.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/functionalstorage-1.20.1-1.2.10.jar",
+              "sha1": "0356c36144adccf2fb33fae12135ce65f9ba52ee",
+              "size": 653393
+            },
+            {
+              "path": "mods/geckolib-forge-1.20.1-4.8.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/geckolib-forge-1.20.1-4.8.2.jar",
+              "sha1": "395a9f21a36dc8466d67c2af67a904e7013460d1",
+              "size": 1038979
+            },
+            {
+              "path": "mods/GeckoLibOculusCompat-Forge-1.0.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/GeckoLibOculusCompat-Forge-1.0.1.jar",
+              "sha1": "d5c91ae0cfade2672bf00628721da661a59930c5",
+              "size": 6239
+            },
+            {
+              "path": "mods/GlassGardens-Forge-1.20.1-2.0.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/GlassGardens-Forge-1.20.1-2.0.0.jar",
+              "sha1": "a210c37763280bcc8b3278a1c1c8ce493a90a4c7",
+              "size": 256419
+            },
+            {
+              "path": "mods/Glodium-1.20-1.5-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Glodium-1.20-1.5-forge.jar",
+              "sha1": "c7534db3248adfcf39a6158b423dfc9bfc99a378",
+              "size": 60550
+            },
+            {
+              "path": "mods/goldengaiabook-1.1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/goldengaiabook-1.1.0.jar",
+              "sha1": "0e8aadfa8e7cc5fcdeb76f576c8a149c6dfe3a1b",
+              "size": 29385
+            },
+            {
+              "path": "mods/guideme-20.1.15.jar",
+              "sha1": "3d432fc99cefcfd17a12635d2d220f09a069f1c7",
+              "size": 9414827,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/3d432fc99cefcfd17a12635d2d220f09a069f1c7/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/3d432fc99cefcfd17a12635d2d220f09a069f1c7/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/3d432fc99cefcfd17a12635d2d220f09a069f1c7/2"
+              ]
+            },
+            {
+              "path": "mods/Haven Animal Seeds-1.20.1-1.0.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Haven%20Animal%20Seeds-1.20.1-1.0.2.jar",
+              "sha1": "3bce0e298705a1c52d81650b5fcb39bd3e3f6a95",
+              "size": 313568
+            },
+            {
+              "path": "mods/HavenCobbleGenerators-1.20.1-1.0.7.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/HavenCobbleGenerators-1.20.1-1.0.7.jar",
+              "sha1": "65e57fbc64763776398e98d3c922ba131d1133f0",
+              "size": 589389
+            },
+            {
+              "path": "mods/HavenExDeorumExpansion-1.20.1-1.0.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/HavenExDeorumExpansion-1.20.1-1.0.0.jar",
+              "sha1": "fcc911335da4dae4c2a2ddb5432c28d9491489c5",
+              "size": 276846
+            },
+            {
+              "path": "mods/HavenGrowth-1.20.1-1.0.5.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/HavenGrowth-1.20.1-1.0.5.jar",
+              "sha1": "3d31594141160165f03d8f48816cfa38caeff079",
+              "size": 435622
+            },
+            {
+              "path": "mods/Highlighter-1.20.1-forge-1.1.9.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Highlighter-1.20.1-forge-1.1.9.jar",
+              "sha1": "644dc33b1745ad100f513b4d169ace86fff3b2bf",
+              "size": 29438
+            },
+            {
+              "path": "mods/Iceberg-1.20.1-forge-1.1.25.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Iceberg-1.20.1-forge-1.1.25.jar",
+              "sha1": "d551ff55814cfb01403b812459ee5a02b020d87b",
+              "size": 134551
+            },
+            {
+              "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+              "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2",
+              "size": 532063
+            },
+            {
+              "path": "mods/Improved-Botania-Pools-1.20.1-v0.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Improved-Botania-Pools-1.20.1-v0.1.jar",
+              "sha1": "901160387fa0794b34809e8d3e5887bd71e9dd0a",
+              "size": 104548
+            },
+            {
+              "path": "mods/Improved-Botania-Spreaders-1.20.1-v0.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Improved-Botania-Spreaders-1.20.1-v0.1.jar",
+              "sha1": "f7d9bf1d5289d30941f5d2bf01022da107e0ba59",
+              "size": 197527
+            },
+            {
+              "path": "mods/IndustrialUpgrade-1.20.1-3.4.0.13.jar",
+              "sha1": "97a098336caa3a6890ed2bf8fedc8fade32c0b1f",
+              "size": 37296369,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/2",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/3",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/4",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/5",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/6",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/7",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/97a098336caa3a6890ed2bf8fedc8fade32c0b1f/8"
+              ]
+            },
+            {
+              "path": "mods/inventoryhud.forge.1.20.1-3.4.26.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/inventoryhud.forge.1.20.1-3.4.26.jar",
+              "sha1": "f0adda10a3d6549e6dfdffd41e72270c61c8a302",
+              "size": 238088
+            },
+            {
+              "path": "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/InventoryProfilesNext-forge-1.20-1.10.20.jar",
+              "sha1": "979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf",
+              "size": 1457354
+            },
+            {
+              "path": "mods/ironchest-1.20.1-14.4.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ironchest-1.20.1-14.4.4.jar",
+              "sha1": "4b2dd0f581e40f8bd6f6e63b2d84c06dfde2c4eb",
+              "size": 311290
+            },
+            {
+              "path": "mods/ItemBorders-1.20.1-forge-1.2.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/ItemBorders-1.20.1-forge-1.2.2.jar",
+              "sha1": "cf42466689489348e1e3a5df00d2ce6c65dd978a",
+              "size": 20832
+            },
+            {
+              "path": "mods/Jade-1.20.1-Forge-11.13.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Jade-1.20.1-Forge-11.13.4.jar",
+              "sha1": "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5",
+              "size": 553523
+            },
+            {
+              "path": "mods/JadeAddons-1.20.1-Forge-5.5.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/JadeAddons-1.20.1-Forge-5.5.1.jar",
+              "sha1": "c4339eb3ef0c4728cb511efe60726653a35c7a0d",
+              "size": 91754
+            },
+            {
+              "path": "mods/jei-1.20.1-forge-15.56.0.205.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/jei-1.20.1-forge-15.56.0.205.jar",
+              "sha1": "7f64b7f8fde7f001ef054dabe3618a8780ba2650",
+              "size": 1778129
+            },
+            {
+              "path": "mods/jumbofurnace-1.20.1-4.0.0.5.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/jumbofurnace-1.20.1-4.0.0.5.jar",
+              "sha1": "ed3311015a934a30405e6f22cf70968d710d8897",
+              "size": 187231
+            },
+            {
+              "path": "mods/Just-Enough-Botania-1.20.1-v0.2.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Just-Enough-Botania-1.20.1-v0.2.1.jar",
+              "sha1": "a2131501794eec36e49876e903c95d7754753060",
+              "size": 31310
+            },
+            {
+              "path": "mods/JustEnoughResources-1.20.1-1.4.0.247.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/JustEnoughResources-1.20.1-1.4.0.247.jar",
+              "sha1": "2747c58f439c37a01139d35cab59ca1a54114009",
+              "size": 276231
+            },
+            {
+              "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+              "sha1": "2019d821bed9071daabed43979433a5473ceee49",
+              "size": 625185
+            },
+            {
+              "path": "mods/kotlinforforge-4.12.0-all.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/kotlinforforge-4.12.0-all.jar",
+              "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
+              "size": 7442998
+            },
+            {
+              "path": "mods/kotlinforforge-4.13.0-all.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/kotlinforforge-4.13.0-all.jar",
+              "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+              "size": 8131545
+            },
+            {
+              "path": "mods/kubejs-forge-2001.6.5-build.26.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/kubejs-forge-2001.6.5-build.26.jar",
+              "sha1": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae",
+              "size": 1658792
+            },
+            {
+              "path": "mods/LegendaryTooltips-1.20.1-forge-1.4.5.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/LegendaryTooltips-1.20.1-forge-1.4.5.jar",
+              "sha1": "7d83a56572d333ea352706872f565b8b8537085c",
+              "size": 55258
+            },
+            {
+              "path": "mods/libIPN-forge-1.20-4.0.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/libIPN-forge-1.20-4.0.2.jar",
+              "sha1": "3e7c7fcdc037a6ae3d9146e718d87fc83f88f6d5",
+              "size": 693301
+            },
+            {
+              "path": "mods/libnonymous-1.20.1-2.3.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/libnonymous-1.20.1-2.3.1.jar",
+              "sha1": "8a9bb48b53865e76b0e7b56d5ddc629d08b75430",
+              "size": 295761
+            },
+            {
+              "path": "mods/LibX-1.20.1-5.0.12.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/LibX-1.20.1-5.0.12.jar",
+              "sha1": "cbf1d3c63bda4a5e2e8fff8feffa3c7fd38f5acc",
+              "size": 1253011
+            },
+            {
+              "path": "mods/manadrill-1.7.0-forge-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/manadrill-1.7.0-forge-1.20.1.jar",
+              "sha1": "b5c23e07b2ea1c76eed427acdb0d0ce309dffee5",
+              "size": 131896
+            },
+            {
+              "path": "mods/megacells-forge-2.4.6-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/megacells-forge-2.4.6-1.20.1.jar",
+              "sha1": "ed6fd5eb0c782529be03f199d66d9a7c9eb2a518",
+              "size": 387196
+            },
+            {
+              "path": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+              "sha1": "e0942d396a70c09038e6c2e5e1da6505178249b8",
+              "size": 37178
+            },
+            {
+              "path": "mods/merequester-forge-1.20.1-1.2.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/merequester-forge-1.20.1-1.2.1.jar",
+              "sha1": "ae47625db6e72241a4a3791dfdd5bcd5cf2dc05c",
+              "size": 168495
+            },
+            {
+              "path": "mods/modernfix-forge-5.27.88+mc1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/modernfix-forge-5.27.88%2Bmc1.20.1.jar",
+              "sha1": "c550424a1a5435dfc838672e1df61289717cb2cc",
+              "size": 1009661
+            },
+            {
+              "path": "mods/moonlight-1.20-2.16.36-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/moonlight-1.20-2.16.36-forge.jar",
+              "sha1": "4b3c2ed059c88a646e2ebb52effe139eb31bba21",
+              "size": 1425231
+            },
+            {
+              "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+              "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c",
+              "size": 76237
+            },
+            {
+              "path": "mods/MysticalAgradditions-1.20.1-7.0.12.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/MysticalAgradditions-1.20.1-7.0.12.jar",
+              "sha1": "b4fcc78796a6e1f637523298cf7b3fe7f1dd3ed9",
+              "size": 335056
+            },
+            {
+              "path": "mods/MysticalAgriculture-1.20.1-7.0.24.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/MysticalAgriculture-1.20.1-7.0.24.jar",
+              "sha1": "e8839d207456a47ed6a576469901a087319b505f",
+              "size": 2372822
+            },
+            {
+              "path": "mods/MysticalCustomization-1.20.1-5.0.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/MysticalCustomization-1.20.1-5.0.3.jar",
+              "sha1": "8496291a5b7d0eecfb2b68f8c10c2bf7ae9c7bf7",
+              "size": 47130
+            },
+            {
+              "path": "mods/MysticalExpansion-1.20.1-1.0.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/MysticalExpansion-1.20.1-1.0.0.jar",
+              "sha1": "e25d727760d81a902c16e656efa88b1094179c07",
+              "size": 129182
+            },
+            {
+              "path": "mods/MythicBotany-1.20.1-4.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/MythicBotany-1.20.1-4.0.4.jar",
+              "sha1": "b616c118d611459a0711931c51c9c4d41408abb4",
+              "size": 2233413
+            },
+            {
+              "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+              "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b",
+              "size": 227495
+            },
+            {
+              "path": "mods/NekosEnchantedBooks-1.19.3-2.0.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/NekosEnchantedBooks-1.19.3-2.0.3.jar",
+              "sha1": "9b7494151519256774e893ca7ac5bffaa17f05b9",
+              "size": 418925
+            },
+            {
+              "path": "mods/noheatmachine-1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/noheatmachine-1.0.jar",
+              "sha1": "995d75a0525a0cbf9fbe62858f5198a58b0a92e0",
+              "size": 2891
+            },
+            {
+              "path": "mods/notenoughcrashes-4.4.9+1.20.1-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/notenoughcrashes-4.4.9%2B1.20.1-forge.jar",
+              "sha1": "5d786730c1aee28751d480d497ce893cdff0bb87",
+              "size": 134885
+            },
+            {
+              "path": "mods/observable-4.4.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/observable-4.4.1.jar",
+              "sha1": "bd44f1fd4eab0e58fd5e05a2e2b23071f132edd0",
+              "size": 473368
+            },
+            {
+              "path": "mods/OctoLib-FORGE-0.5.0.1+1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/OctoLib-FORGE-0.5.0.1%2B1.20.1.jar",
+              "sha1": "9eab28baff36942e1c924489e34753df10f40208",
+              "size": 424035
+            },
+            {
+              "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/oculus-mc1.20.1-1.8.0.jar",
+              "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+              "size": 2851119
+            },
+            {
+              "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+              "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+              "size": 188661
+            },
+            {
+              "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Patchouli-1.20.1-85-FORGE.jar",
+              "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
+              "size": 642732
+            },
+            {
+              "path": "mods/PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+              "sha1": "378cc9730d1f11cd4c50add96263baccacdb4942",
+              "size": 102164
+            },
+            {
+              "path": "mods/pipez-forge-1.20.1-1.2.26.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/pipez-forge-1.20.1-1.2.26.jar",
+              "sha1": "1c32e2fff406f1e8ee6b0689eca257f6bc28e4c7",
+              "size": 431615
+            },
+            {
+              "path": "mods/Placebo-1.20.1-8.6.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Placebo-1.20.1-8.6.3.jar",
+              "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f",
+              "size": 282474
+            },
+            {
+              "path": "mods/polylib-forge-2000.0.3-build.143.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/polylib-forge-2000.0.3-build.143.jar",
+              "sha1": "bf49919adc9e9109196762ff20030f823790e2db",
+              "size": 1343694
+            },
+            {
+              "path": "mods/polymorph-forge-0.49.10+1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/polymorph-forge-0.49.10%2B1.20.1.jar",
+              "sha1": "e4afd6f512cc06311320357ed974cee586e031c3",
+              "size": 299601
+            },
+            {
+              "path": "mods/powerutils-1.8.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/powerutils-1.8.jar",
+              "sha1": "c8bf8ed05d2603562477a4b9873d4fa98026d31a",
+              "size": 71203
+            },
+            {
+              "path": "mods/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+              "sha1": "6ccb76043763f929a11f1857a57b41bb70ab7512",
+              "size": 7080698
+            },
+            {
+              "path": "mods/Pretty Rain-1.20.1-Forge-1.1.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Pretty%20Rain-1.20.1-Forge-1.1.3.jar",
+              "sha1": "9b787b001c0b573927e21fd7b04254f0170e8157",
+              "size": 601125
+            },
+            {
+              "path": "mods/Prism-1.20.1-forge-1.0.5.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Prism-1.20.1-forge-1.0.5.jar",
+              "sha1": "bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3",
+              "size": 52205
+            },
+            {
+              "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+              "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213",
+              "size": 1790007
+            },
+            {
+              "path": "mods/quantumgenerators-1.8.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/quantumgenerators-1.8.jar",
+              "sha1": "37b392b1cd557bc143e6b26395ca6f8d8e52ac71",
+              "size": 159523
+            },
+            {
+              "path": "mods/questsadditions-1.4.7.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/questsadditions-1.4.7.jar",
+              "sha1": "789aeefff75e389bd311cff9ccfe422493dfe694",
+              "size": 112015
+            },
+            {
+              "path": "mods/Re-Avaritia-forge-1.20.1-1.4.2-release.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Re-Avaritia-forge-1.20.1-1.4.2-release.jar",
+              "sha1": "d127e9ac5a00768b567aa1790710c39e16748fcd",
+              "size": 3739642
+            },
+            {
+              "path": "mods/reactorplus-1.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/reactorplus-1.1.jar",
+              "sha1": "aa795ac789a6f51d3d8f2f0254f484b1c1b63a11",
+              "size": 33335
+            },
+            {
+              "path": "mods/relics-1.20.1-0.8.0.13.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/relics-1.20.1-0.8.0.13.jar",
+              "sha1": "940358d190780a9a59a69dd7e75a5e7cf07e4209",
+              "size": 1521089
+            },
+            {
+              "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+              "sha1": "597d40920dcc935f963842c817dcc4901862ab14",
+              "size": 136923
+            },
+            {
+              "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+              "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+              "size": 432753
+            },
+            {
+              "path": "mods/rhino-forge-2001.2.3-build.10.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/rhino-forge-2001.2.3-build.10.jar",
+              "sha1": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1",
+              "size": 1798244
+            },
+            {
+              "path": "mods/roberts_collection-2.0.0-forge-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/roberts_collection-2.0.0-forge-1.20.1.jar",
+              "sha1": "a26648e18e76ea0541f980b77313723339b194fc",
+              "size": 2814975
+            },
+            {
+              "path": "mods/rrls-4.0.6.1+mc1.20.1-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/rrls-4.0.6.1%2Bmc1.20.1-forge.jar",
+              "sha1": "c8f154b0b03dde15c5e901fc7c0c7c701466211d",
+              "size": 277896
+            },
+            {
+              "path": "mods/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/rubidium-extra-0.5.4.4%2Bmc1.20.1-build.131.jar",
+              "sha1": "bb422d5626bf69841e444a3e545c8e71b6928cf8",
+              "size": 568608
+            },
+            {
+              "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/Searchables-forge-1.20.1-1.0.3.jar",
+              "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee",
+              "size": 77732
+            },
+            {
+              "path": "mods/seeded-grass-1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/seeded-grass-1.jar",
+              "sha1": "e3f57c499b65329711a0d0b6c6e3f05f31a5dbfe",
+              "size": 4565
+            },
+            {
+              "path": "mods/servercore-forge-1.5.2+1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/servercore-forge-1.5.2%2B1.20.1.jar",
+              "sha1": "75c6418edc76da55ec89f417e8c43c9d1873fceb",
+              "size": 1508496
+            },
+            {
+              "path": "mods/simplyquarries-1.8.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/simplyquarries-1.8.jar",
+              "sha1": "93af2c6cf42c8d464b487026a20411fa90e78862",
+              "size": 136107
+            },
+            {
+              "path": "mods/SkyblockBuilder-1.20.1-5.1.34.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/SkyblockBuilder-1.20.1-5.1.34.jar",
+              "sha1": "af63f554be028f2b3bdab3c40470c16823205851",
+              "size": 459002
+            },
+            {
+              "path": "mods/SkyGUIs-1.20.1-3.0.16.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/SkyGUIs-1.20.1-3.0.16.jar",
+              "sha1": "a9151420d70d1270d752b75dd199b3e3985bdb10",
+              "size": 199762
+            },
+            {
+              "path": "mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
+              "sha1": "3fd79132dba444bd109b5de4ad75dee06a48e130",
+              "size": 41044
+            },
+            {
+              "path": "mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+              "sha1": "2cb4af9d24eea23fbf4844ecac915a5633b020ac",
+              "size": 1350084
+            },
+            {
+              "path": "mods/sophisticatedcore-1.20.1-1.5.50.2543.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/sophisticatedcore-1.20.1-1.5.50.2543.jar",
+              "sha1": "a83b3af76413d712a1189e678e721e004d1667c0",
+              "size": 1817731
+            },
+            {
+              "path": "mods/sophisticatedstorage-1.20.1-1.5.32.2285.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/sophisticatedstorage-1.20.1-1.5.32.2285.jar",
+              "sha1": "1e02f88c84bcf2fac4128b8c174e02b4f1c44532",
+              "size": 2126609
+            },
+            {
+              "path": "mods/spark-1.10.53-forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/spark-1.10.53-forge.jar",
+              "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1",
+              "size": 3114590
+            },
+            {
+              "path": "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+              "sha1": "f80f9eed728966adcfbcc848633e789645057281",
+              "size": 206584
+            },
+            {
+              "path": "mods/supermartijn642corelib-1.1.25-forge-mc1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/supermartijn642corelib-1.1.25-forge-mc1.20.1.jar",
+              "sha1": "9f1fbfc7ab1a60529a570b8d7e49092502761cea",
+              "size": 559790
+            },
+            {
+              "path": "mods/supplementaries-1.20-3.1.44-forge.jar",
+              "sha1": "01e9bd4c264c6e04c7613095438bf0eee657b16f",
+              "size": 13686603,
+              "parts": [
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/01e9bd4c264c6e04c7613095438bf0eee657b16f/0",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/01e9bd4c264c6e04c7613095438bf0eee657b16f/1",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/01e9bd4c264c6e04c7613095438bf0eee657b16f/2",
+                "https://animazeros.github.io/packs/site-b8cc8eaa/parts/01e9bd4c264c6e04c7613095438bf0eee657b16f/3"
+              ]
+            },
+            {
+              "path": "mods/theoneprobe-1.20.1-10.0.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/theoneprobe-1.20.1-10.0.4.jar",
+              "sha1": "e89095b9dce0aff74dc9c9677305cbcfae901249",
+              "size": 331259
+            },
+            {
+              "path": "mods/time-in-a-bottle-4.1.1-mc1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/time-in-a-bottle-4.1.1-mc1.20.1.jar",
+              "sha1": "c6691825489b709066f2a348c49609ca7da7f267",
+              "size": 57462
+            },
+            {
+              "path": "mods/titanium-1.20.1-3.8.34.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/titanium-1.20.1-3.8.34.jar",
+              "sha1": "06a073e2f7005eedcfb8ccb011f21f89db9e8e8c",
+              "size": 622073
+            },
+            {
+              "path": "mods/tooltipoverhaul-forge-1.20.1-2.0.6.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/tooltipoverhaul-forge-1.20.1-2.0.6.jar",
+              "sha1": "9137bdd1fa3a6df37ec846a8aa8386dbc787b982",
+              "size": 924607
+            },
+            {
+              "path": "mods/torchmaster-20.1.9.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/torchmaster-20.1.9.jar",
+              "sha1": "9a7f4ffdfe0dfe0a8071ac6501e52b1b4e208758",
+              "size": 119348
+            },
+            {
+              "path": "mods/trashcans-1.1.2-forge-mc1.20.4.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/trashcans-1.1.2-forge-mc1.20.4.jar",
+              "sha1": "a190dea5b210b57ee86aed487c20e83c27a0717e",
+              "size": 169011
+            },
+            {
+              "path": "mods/TravelersTitles-1.20-Forge-4.0.2.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/TravelersTitles-1.20-Forge-4.0.2.jar",
+              "sha1": "64a435eaa6e08fff5af2c720c3b6a40fe292f2f7",
+              "size": 228191
+            },
+            {
+              "path": "mods/tru.e-ending-v1.1.0c.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/tru.e-ending-v1.1.0c.jar",
+              "sha1": "ab318879312d428eda430006efd14911a15ddd44",
+              "size": 5525883
+            },
+            {
+              "path": "mods/trueexcalibur-1.0.0-forge-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/trueexcalibur-1.0.0-forge-1.20.1.jar",
+              "sha1": "e0c03810fd2aab13a32283e5af564506b9500878",
+              "size": 68833
+            },
+            {
+              "path": "mods/visual_recipe_editor-1.3.0-forge-1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/visual_recipe_editor-1.3.0-forge-1.20.1.jar",
+              "sha1": "8e3ea8e33ad4ca5869802e5fc7cc9ea4c6a186c4",
+              "size": 949205
+            },
+            {
+              "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/voicechat-forge-1.20.1-2.6.22.jar",
+              "sha1": "cc94c3eecc325ea3066ee3cd8bf57142d1b11762",
+              "size": 4923439
+            },
+            {
+              "path": "mods/wateringcan-1.0.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/wateringcan-1.0.jar",
+              "sha1": "7a0d1fc1bf2e1757324397da10a8d1ee7a8329a6",
+              "size": 13894
+            },
+            {
+              "path": "mods/watut-forge-1.20.1-1.2.3.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/watut-forge-1.20.1-1.2.3.jar",
+              "sha1": "d376debf1f96f37dbedf56919baeb7da2dcef9ab",
+              "size": 435496
+            },
+            {
+              "path": "mods/WI-Zoom-1.5-MC1.20.1-Forge.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/WI-Zoom-1.5-MC1.20.1-Forge.jar",
+              "sha1": "de100712cf2b7187a23f5cd726b93e576592979b",
+              "size": 141897
+            },
+            {
+              "path": "mods/YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/YeetusExperimentus-Forge-2.3.1-build.6%2Bmc1.20.1.jar",
+              "sha1": "6efdaf5d213f779e51aa84631a5f06a306351e75",
+              "size": 568278
+            },
+            {
+              "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+              "url": "https://animazeros.github.io/packs/site-b8cc8eaa/files/mods/YungsApi-1.20-Forge-4.0.6.jar",
+              "sha1": "af584b690f5646c6032002b58abc4591beed3833",
+              "size": 370524
+            }
+          ],
+          "overrides": {
+            "sha1": "f78cea68b5430eae1074afd1c3a5256dde18e9ea",
+            "size": 101952120,
+            "parts": [
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/0",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/1",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/2",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/3",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/4",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/5",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/6",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/7",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/8",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/9",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/10",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/11",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/12",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/13",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/14",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/15",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/16",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/17",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/18",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/19",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/20",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/21",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/22",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/23",
+              "https://animazeros.github.io/packs/site-b8cc8eaa/parts/f78cea68b5430eae1074afd1c3a5256dde18e9ea/24"
+            ]
+          }
+        },
         {
           "version": "1.0.1",
           "date": "2026-12-24",
