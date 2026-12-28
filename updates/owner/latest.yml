@@ -1,8 +1,8 @@
-version: 1.2.1
+version: 4.1.1
 files:
-  - url: AnimaLauncher-Owner-Setup-1.2.1.exe
-    sha512: j3Q8GkqnWrngk8HkKE0tTODuc5k/ZjBlFF9HaZuwtFDVPMz8kNLvH6l9WJ1iR3SU58QmOX+oWi/HyW5b27e/uw==
-    size: 82748567
-path: AnimaLauncher-Owner-Setup-1.2.1.exe
-sha512: j3Q8GkqnWrngk8HkKE0tTODuc5k/ZjBlFF9HaZuwtFDVPMz8kNLvH6l9WJ1iR3SU58QmOX+oWi/HyW5b27e/uw==
-releaseDate: '2026-11-13T12:49:57.681Z'
+  - url: AnimaLauncher-Owner-Setup-4.1.1.exe
+    sha512: XlrldQKQQQvAxSa+F35unI+gDam33U6zXyVJ4HpkGR/UppTz0csUmW+mm/wBIc64OVXEY3k7SicYKOUS5T2dYg==
+    size: 82862731
+path: AnimaLauncher-Owner-Setup-4.1.1.exe
+sha512: XlrldQKQQQvAxSa+F35unI+gDam33U6zXyVJ4HpkGR/UppTz0csUmW+mm/wBIc64OVXEY3k7SicYKOUS5T2dYg==
+releaseDate: '2026-12-28T08:15:21.147Z'
