@@ -1,8 +1,8 @@
-version: 4.1.1
+version: 4.1.2
 files:
-  - url: AnimaLauncher-PreOwner-Setup-4.1.1.exe
-    sha512: 23xgr6yhPfRzQkQzjm3ZihnaQQql+w1H7Ges5pV94RBgnKdZhaXb12Pk8foBeMlAgXE4C1BYDcSegWX8rHpLrA==
-    size: 82862628
-path: AnimaLauncher-PreOwner-Setup-4.1.1.exe
-sha512: 23xgr6yhPfRzQkQzjm3ZihnaQQql+w1H7Ges5pV94RBgnKdZhaXb12Pk8foBeMlAgXE4C1BYDcSegWX8rHpLrA==
-releaseDate: '2026-12-28T08:15:56.920Z'
+  - url: AnimaLauncher-PreOwner-Setup-4.1.2.exe
+    sha512: PhXN3zwIF9HMTXGZWtj9VDf/PPC+2aF0dMEpssssOVGPVt3vn6ttgf7hP4j+UEIs5Vpnd6eUDijGP8GqdexY2A==
+    size: 82862634
+path: AnimaLauncher-PreOwner-Setup-4.1.2.exe
+sha512: PhXN3zwIF9HMTXGZWtj9VDf/PPC+2aF0dMEpssssOVGPVt3vn6ttgf7hP4j+UEIs5Vpnd6eUDijGP8GqdexY2A==
+releaseDate: '2026-12-28T12:41:11.520Z'
