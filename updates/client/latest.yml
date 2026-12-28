@@ -1,8 +1,8 @@
-version: 4.0.0
+version: 4.1.0
 files:
-  - url: AnimaLauncher-Client-Setup-4.0.0.exe
-    sha512: syUYXfFi1E+OokqLo/Yeplw/jEjExv3CkVdxnDkwG6RTeDydUd0UJosALsJ0rSQ8oqMSMbUjf04y65daWLVRJQ==
-    size: 82851905
-path: AnimaLauncher-Client-Setup-4.0.0.exe
-sha512: syUYXfFi1E+OokqLo/Yeplw/jEjExv3CkVdxnDkwG6RTeDydUd0UJosALsJ0rSQ8oqMSMbUjf04y65daWLVRJQ==
-releaseDate: '2026-12-26T16:05:45.920Z'
+  - url: AnimaLauncher-Client-Setup-4.1.0.exe
+    sha512: KI3bZLjYVdpTD8zpF15lSr0/mlaweV8830SiulhhRqkol9k5fdler2Pb+UTOVwwo67VkOqGsC+639sFSMWbXWg==
+    size: 82861536
+path: AnimaLauncher-Client-Setup-4.1.0.exe
+sha512: KI3bZLjYVdpTD8zpF15lSr0/mlaweV8830SiulhhRqkol9k5fdler2Pb+UTOVwwo67VkOqGsC+639sFSMWbXWg==
+releaseDate: '2026-12-28T07:38:47.319Z'
